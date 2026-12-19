@@ -28,28 +28,21 @@ Adjust **Volume** and **Graphics** on the main menu, then select **Enter game** 
 
 | Key or gesture | Action |
 | --- | --- |
-| `1` / `2` / `3` / `4` / `5` | Cab / orbit / chase / trackside / free flight |
-| `C` / `R` | Cycle cameras / reset view |
-| Left drag | Orbit or look around |
-| `Shift` + left drag | Move the focus along the train and adjust height |
-| Scroll or right drag | Change camera distance or seat position |
-| `+` / `−` | Change optical zoom |
-| Arrow keys, `Q` / `E` | Fly in free camera mode, lower / raise camera (`Shift` for speed) |
-| Middle click | Reset camera |
+| `1–5` / `C` | Cab, orbit, chase, trackside, free flight / cycle cameras |
+| `R` / Middle click | Reset camera view |
+| Left drag / `Shift` + drag | Orbit or look around / pan focus along train & adjust height |
+| Scroll / Right drag / `+` / `−` | Camera distance or seat position / optical zoom |
+| Arrow keys, `Q` / `E` | Fly in free camera, lower / raise (`Shift` for speed) |
 | `A` / `D` / `X` / `Delete` | Power / brake / coast / emergency brake |
-| `W` / `S` | Step between forward, neutral and reverse while stopped in `N` |
-| `B` | Cycle through connected cabs while stopped |
-| `T` / `G` | Open or close doors while stopped / automatic driving |
-| `J` | Toggle the next available crossover |
-| `L` | Continue west at Pingguoyuan or start a mountain staff run |
-| `Z` | Toggle power for the selected set |
-| `M`, then zoom in | Click a mint coupler to uncouple or an amber coupler to couple |
-| `H` / `Shift + H` | Cycle head and tail lamps |
+| `W` / `S` / `B` | Forward–neutral–reverse (in `N`) / cycle connected cabs (while stopped) |
+| `T` / `G` | Open or close doors (while stopped) / automatic driving |
+| `J` / `L` | Toggle next crossover / continue west at Pingguoyuan or start mountain staff run |
+| `Z` / `H` (`Shift + H`) | Toggle power for selected set / cycle head and tail lamps |
 | `Space` / `V` | Horn / mute |
-| `M` / `N` | Live track map & Beijing clock / station & siding selector |
+| `M` | Live track map, Beijing clock, switches & couplers (zoom in to couple/uncouple) |
+| `N` | Station & siding selector (press again to return) |
 | `F` / `P` / `Tab` | Hide overlays / pause / simulation speed (`×1`, `×2`, `×4`) |
-| `F1` or `/` | Show or hide controls while driving |
-| `Esc` | Confirm return to the main menu |
+| `F1` or `/` / `Esc` | Show or hide controls / confirm return to main menu |
 
 ## Highlights
 
