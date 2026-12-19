@@ -1,12 +1,13 @@
 # Beijing Subway · Line 1
 
-A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihui East, plus the western mountain climb to Fushouling and Gaojing, Gucheng Depot, and Sihui Depot) for Apple Silicon and Intel Macs.
+A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihui East, plus the western mountain climb to Fushouling and Gaojing, Gucheng Depot, and Sihui Depot) for macOS (Apple Silicon & Intel) and Windows (x64).
 
 ## Download & Install
 
-1. Download **`Beijing-Line-1-v0.7.2-macOS.zip`** from the [Latest Release (v0.7.2)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
-2. Unzip it and open **Beijing Line 1.app**.
-3. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
+- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.7.2-macOS.zip`** from the [Latest Release (v0.7.2)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+  Unzip it and open **Beijing Line 1.app**. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
+- **Windows (x64):** Download **`Beijing-Line-1-v0.7.2-Windows.zip`** from the [Latest Release (v0.7.2)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+  Unzip it and run **Beijing Line 1/Beijing Line 1.exe** (keep `Beijing Line 1.pck` in the same folder). If Windows SmartScreen warns about an unrecognized app, click **More info** → **Run anyway**.
 
 ## Releases
 
@@ -34,7 +35,7 @@ Adjust **Volume** and **Graphics** on the main menu, then select **Enter game** 
 | Left drag / `Shift` + drag | Orbit or look around / pan focus along train & adjust height |
 | Scroll / Right drag / `+` / `−` | Camera distance or seat position / optical zoom |
 | Arrow keys, `Q` / `E` | Fly in free camera, lower / raise (`Shift` for speed) |
-| `A` / `D` / `X` / `Delete` | Power / brake / coast / emergency brake |
+| `A` / `D` / `X` / `Delete` or `Backspace` | Power / brake / coast / emergency brake |
 | `W` / `S` / `B` | Direction (Fwd / N / Rev) in coast / switch cab (while stopped) |
 | `T` / `G` | Open or close doors (while stopped) / auto drive |
 | `J` | Toggle next track switch |
