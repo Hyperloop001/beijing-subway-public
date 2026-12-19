@@ -13,10 +13,6 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 | Version | Date | Download | Notes |
 | --- | --- | --- | --- |
-| **v0.8.0** | 2026-12-19 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.8.0/Beijing-Line-1-v0.8.0-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.8.0/Beijing-Line-1-v0.8.0-Windows.zip) | Add Windows (x64) release alongside macOS universal, bundled Noto Sans SC font, and Delete/Backspace emergency brake |
-| **v0.7.2** | 2026-12-19 | [Beijing-Line-1-v0.7.2-macOS.zip](https://github.com/Hyperloop001/beijing-subway-public/releases/tag/v0.7.2) | Improve control labels and remove L hotkey |
-| **v0.7.1** | 2026-12-18 | [Beijing-Line-1-v0.7.1-macOS.zip](https://github.com/Hyperloop001/beijing-subway-public/releases/tag/v0.7.1) | macOS universal release (Apple Silicon & Intel) |
-| **v0.7** | 2026-12-18 | [Beijing-Line-1-v0.7-macOS.zip](https://github.com/Hyperloop001/beijing-subway-public/releases/tag/v0.7) | Initial public macOS universal release (Apple Silicon & Intel) |
 
 ## Getting Started
 
