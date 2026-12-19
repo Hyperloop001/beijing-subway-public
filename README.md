@@ -4,7 +4,7 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 ## Download & Install
 
-1. Download **`Beijing-Line-1-v0.7.1-macOS.zip`** from the [Latest Release (v0.7.1)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+1. Download **`Beijing-Line-1-v0.7.2-macOS.zip`** from the [Latest Release (v0.7.2)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
 2. Unzip it and open **Beijing Line 1.app**.
 3. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
 
@@ -12,6 +12,7 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 | Version | Date | Download | Notes |
 | --- | --- | --- | --- |
+| **v0.7.2** | 2026-12-19 | [Beijing-Line-1-v0.7.2-macOS.zip](https://github.com/Hyperloop001/beijing-subway-public/releases/tag/v0.7.2) | Improve control labels and remove L hotkey |
 | **v0.7.1** | 2026-12-18 | [Beijing-Line-1-v0.7.1-macOS.zip](https://github.com/Hyperloop001/beijing-subway-public/releases/tag/v0.7.1) | macOS universal release (Apple Silicon & Intel) |
 | **v0.7** | 2026-12-18 | [Beijing-Line-1-v0.7-macOS.zip](https://github.com/Hyperloop001/beijing-subway-public/releases/tag/v0.7) | Initial public macOS universal release (Apple Silicon & Intel) |
 
