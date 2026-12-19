@@ -34,14 +34,14 @@ Adjust **Volume** and **Graphics** on the main menu, then select **Enter game** 
 | Scroll / Right drag / `+` / `−` | Camera distance or seat position / optical zoom |
 | Arrow keys, `Q` / `E` | Fly in free camera, lower / raise (`Shift` for speed) |
 | `A` / `D` / `X` / `Delete` | Power / brake / coast / emergency brake |
-| `W` / `S` / `B` | Forward–neutral–reverse (in `N`) / cycle connected cabs (while stopped) |
-| `T` / `G` | Open or close doors (while stopped) / automatic driving |
-| `J` / `L` | Toggle next crossover / continue west at Pingguoyuan or start mountain staff run |
+| `W` / `S` / `B` | Direction (Fwd / N / Rev) in coast / switch cab (while stopped) |
+| `T` / `G` | Open or close doors (while stopped) / auto drive |
+| `J` / `L` | Toggle next track switch / continue west at Pingguoyuan or start mountain staff run |
 | `Z` / `H` (`Shift + H`) | Toggle power for selected set / cycle head and tail lamps |
 | `Space` / `V` | Horn / mute |
-| `M` | Live track map, Beijing clock, switches & couplers (zoom in to couple/uncouple) |
-| `N` | Station & siding selector (press again to return) |
-| `F` / `P` / `Tab` | Hide overlays / pause / simulation speed (`×1`, `×2`, `×4`) |
+| `M` | **Control Map** — switches, couplers, change trains (zoom in to couple/uncouple) |
+| `N` | **Locations** — view all stations & depots and place current train there |
+| `F` / `P` / `Tab` | Hide HUD / pause / sim speed (`×1`, `×2`, `×4`) |
 | `F1` or `/` / `Esc` | Show or hide controls / confirm return to main menu |
 
 ## Highlights
