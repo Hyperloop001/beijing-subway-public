@@ -36,7 +36,7 @@ Adjust **Volume** and **Graphics** on the main menu, then select **Enter game** 
 | `A` / `D` / `X` / `Delete` | Power / brake / coast / emergency brake |
 | `W` / `S` / `B` | Direction (Fwd / N / Rev) in coast / switch cab (while stopped) |
 | `T` / `G` | Open or close doors (while stopped) / auto drive |
-| `J` / `L` | Toggle next track switch / continue west at Pingguoyuan or start mountain staff run |
+| `J` | Toggle next track switch |
 | `Z` / `H` (`Shift + H`) | Toggle power for selected set / cycle head and tail lamps |
 | `Space` / `V` | Horn / mute |
 | `M` | **Control Map** — switches, couplers, change trains (zoom in to couple/uncouple) |
