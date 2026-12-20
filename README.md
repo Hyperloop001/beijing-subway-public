@@ -4,15 +4,16 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 ## Download & Install
 
-- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.3-macOS.zip`** from the [Latest Release (v0.9.3)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.4-macOS.zip`** from the [Latest Release (v0.9.4)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and open **Beijing Line 1.app**. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
-- **Windows (x64):** Download **`Beijing-Line-1-v0.9.3-Windows.zip`** from the [Latest Release (v0.9.3)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **Windows (x64):** Download **`Beijing-Line-1-v0.9.4-Windows.zip`** from the [Latest Release (v0.9.4)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and run **Beijing Line 1/Beijing Line 1.exe** (keep `Beijing Line 1.pck` in the same folder). If Windows SmartScreen warns about an unrecognized app, click **More info** → **Run anyway**.
 
 ## Releases
 
 | Version | Date | Download | Notes |
 | --- | --- | --- | --- |
+| **v0.9.4** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.4/Beijing-Line-1-v0.9.4-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.4/Beijing-Line-1-v0.9.4-Windows.zip) | DK16 flat roof with trapezoidal AC shroud & cab light-leak fix, DKZ4 smooth rounded gangway corners/roof brow, narrower rounded-top gangway with transparent-glass passage door, and updated title screen with author credit |
 | **v0.9.3** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.3/Beijing-Line-1-v0.9.3-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.3/Beijing-Line-1-v0.9.3-Windows.zip) | various tunnel lighting refinement |
 | **v0.9.2** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.2/Beijing-Line-1-v0.9.2-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.2/Beijing-Line-1-v0.9.2-Windows.zip) | Compact round-opening cab couplers & raised cradle, enlarged DK16 headlights, DKZ4 cab-nose stripe seam fix, bus-style dual-tone horn, and Gucheng curved tunnel wall leak fix |
 | **v0.9.1** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.1/Beijing-Line-1-v0.9.1-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.1/Beijing-Line-1-v0.9.1-Windows.zip) | Class-tabbed & paginated train selector, unified body/undercarriage enamel shaders, DK16 & DKZ4 visual/cab/coupler fixes, camshaft DC traction & per-car mixed-consist audio, and Gucheng/Sihui crossover & switch fixes |
