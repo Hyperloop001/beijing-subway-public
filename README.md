@@ -49,8 +49,8 @@ Adjust **Volume** and **Graphics** on the main menu, then select **Enter game** 
 | `J` | Toggle next track switch |
 | `Z` / `H` (`Shift + H`) | Toggle power for selected set / cycle head and tail lamps |
 | `Space` / `V` | Horn / mute |
-| `M` | **Control Map** — switches, couplers, change trains (zoom in to couple/uncouple) |
-| `N` | **Locations** — view all stations & depots and place current train there |
+| `M` | **Control Center** — switches, couplers, change trains (zoom in to couple/uncouple) |
+| `N` | **Station Select** — view all stations & depots and place current train there |
 | `F` / `P` / `Tab` | Hide HUD / pause / sim speed (`×1`, `×2`, `×4`) |
 | `F1` or `/` / `Esc` | Show or hide controls / confirm return to main menu |
 
@@ -58,5 +58,5 @@ Adjust **Volume** and **Graphics** on the main menu, then select **Enter game** 
 
 - **25 stations:** All 23 classic Line 1 stations from Pingguoyuan to Sihui East (30.44 km) with individual station finishes, plus Fushouling (52) and Gaojing (53) on the western climb.
 - **Two full depots:** Gucheng Depot (15 shed roads, staff station 16–17, maintenance hall 18–20) and Sihui Depot (four-track throat, reversing roads, bays 17–26).
-- **Fleet & coupling:** Two 3-car inspection sets (`J01`, `J02`) and seven 6-car DKZ4 passenger sets (`S401`–`S429`) with working cabs, per-car power/doors, and free coupling/uncoupling on the live map.
-- **Signals, lighting & audio:** Three-aspect block signalling, Beijing day/night clock, tunnel/station lighting transitions, and synthesized VVVF traction, air brakes, horn, rail joints, and curve squeal.
+- **Fleet & coupling:** Two 3-car inspection sets (`J01`, `J02`), seven 6-car DKZ4 passenger sets (`S401`–`S429`), and DK16 sets with working cabs, per-car power/doors, and free coupling/uncoupling on the live map.
+- **Signals, lighting & audio:** Three-aspect block signalling, Beijing day/night clock starting at local PC time, per-bore tunnel headlight culling, station/tunnel lighting transitions, and synthesized VVVF & camshaft DC traction, air brakes, dual-reed horn, pneumatic doors, rail joints, and curve squeal.
