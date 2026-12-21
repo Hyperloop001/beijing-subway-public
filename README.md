@@ -4,15 +4,16 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 ## Download & Install
 
-- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.8-macOS.zip`** from the [Latest Release (v0.9.8)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.9-macOS.zip`** from the [Latest Release (v0.9.9)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and open **Beijing Line 1.app**. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
-- **Windows (x64):** Download **`Beijing-Line-1-v0.9.8-Windows.zip`** from the [Latest Release (v0.9.8)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **Windows (x64):** Download **`Beijing-Line-1-v0.9.9-Windows.zip`** from the [Latest Release (v0.9.9)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and run **Beijing Line 1/Beijing Line 1.exe** (keep `Beijing Line 1.pck` in the same folder). If Windows SmartScreen warns about an unrecognized app, click **More info** → **Run anyway**.
 
 ## Releases
 
 | Version | Date | Download | Notes |
 | --- | --- | --- | --- |
+| **v0.9.9** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.9/Beijing-Line-1-v0.9.9-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.9/Beijing-Line-1-v0.9.9-Windows.zip) | third rail placement fix and track bug fix |
 | **v0.9.8** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.8/Beijing-Line-1-v0.9.8-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.8/Beijing-Line-1-v0.9.8-Windows.zip) | Manual-mode braking-curve suggested speed, per-bore tunnel headlight culling, Station Select (N) & Control Center (M) HUD controls, and local PC start time |
 | **v0.9.7** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.7/Beijing-Line-1-v0.9.7-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.7/Beijing-Line-1-v0.9.7-Windows.zip) | fix vehicle clearance |
 | **v0.9.6** | 2026-12-20 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.6/Beijing-Line-1-v0.9.6-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.6/Beijing-Line-1-v0.9.6-Windows.zip) | Dual-axle resonant curve squeal, combined heavy coach & warm brassy dual-reed horn, pneumatic pocket-door audio with warning beeps, and updated title screen |
