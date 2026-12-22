@@ -4,15 +4,16 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 ## Download & Install
 
-- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.16-macOS.zip`** from the [Latest Release (v0.9.16)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.17-macOS.zip`** from the [Latest Release (v0.9.17)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and open **Beijing Line 1.app**. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
-- **Windows (x64):** Download **`Beijing-Line-1-v0.9.16-Windows.zip`** from the [Latest Release (v0.9.16)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **Windows (x64):** Download **`Beijing-Line-1-v0.9.17-Windows.zip`** from the [Latest Release (v0.9.17)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and run **Beijing Line 1/Beijing Line 1.exe** (keep `Beijing Line 1.pck` in the same folder). If Windows SmartScreen warns about an unrecognized app, click **More info** → **Run anyway**.
 
 ## Releases
 
 | Version | Date | Download | Notes |
 | --- | --- | --- | --- |
+| **v0.9.17** | 2026-12-22 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.17/Beijing-Line-1-v0.9.17-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.17/Beijing-Line-1-v0.9.17-Windows.zip) | switch fix |
 | **v0.9.16** | 2026-12-22 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.16/Beijing-Line-1-v0.9.16-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.16/Beijing-Line-1-v0.9.16-Windows.zip) | env system update |
 | **v0.9.15** | 2026-12-22 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.15/Beijing-Line-1-v0.9.15-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.15/Beijing-Line-1-v0.9.15-Windows.zip) | route update |
 | **v0.9.14** | 2026-12-22 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.14/Beijing-Line-1-v0.9.14-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.14/Beijing-Line-1-v0.9.14-Windows.zip) | various refinement to models |
