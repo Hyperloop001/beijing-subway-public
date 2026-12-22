@@ -4,15 +4,16 @@ A 3D railway simulator of the classic Beijing Subway Line 1 (Pingguoyuan to Sihu
 
 ## Download & Install
 
-- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.14-macOS.zip`** from the [Latest Release (v0.9.14)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **macOS (Apple Silicon & Intel):** Download **`Beijing-Line-1-v0.9.15-macOS.zip`** from the [Latest Release (v0.9.15)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and open **Beijing Line 1.app**. If macOS Gatekeeper warns that the app is from an unidentified developer, right-click **Beijing Line 1.app** → **Open** (or run `xattr -cr "Beijing Line 1.app"` in Terminal).
-- **Windows (x64):** Download **`Beijing-Line-1-v0.9.14-Windows.zip`** from the [Latest Release (v0.9.14)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
+- **Windows (x64):** Download **`Beijing-Line-1-v0.9.15-Windows.zip`** from the [Latest Release (v0.9.15)](https://github.com/Hyperloop001/beijing-subway-public/releases/latest).
   Unzip it and run **Beijing Line 1/Beijing Line 1.exe** (keep `Beijing Line 1.pck` in the same folder). If Windows SmartScreen warns about an unrecognized app, click **More info** → **Run anyway**.
 
 ## Releases
 
 | Version | Date | Download | Notes |
 | --- | --- | --- | --- |
+| **v0.9.15** | 2026-12-22 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.15/Beijing-Line-1-v0.9.15-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.15/Beijing-Line-1-v0.9.15-Windows.zip) | route update |
 | **v0.9.14** | 2026-12-22 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.14/Beijing-Line-1-v0.9.14-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.14/Beijing-Line-1-v0.9.14-Windows.zip) | various refinement to models |
 | **v0.9.13** | 2026-12-21 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.13/Beijing-Line-1-v0.9.13-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.13/Beijing-Line-1-v0.9.13-Windows.zip) | DK16 roof fix |
 | **v0.9.12** | 2026-12-21 | [macOS](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.12/Beijing-Line-1-v0.9.12-macOS.zip) · [Windows](https://github.com/Hyperloop001/beijing-subway-public/releases/download/v0.9.12/Beijing-Line-1-v0.9.12-Windows.zip) | fix sign reflection and auto departer logic |
